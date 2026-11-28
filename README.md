@@ -51,7 +51,7 @@ model_directory/
 └── subfigure_yolo11x_best.pt          # document workflow only
 ```
 
-Checkpoint filenames, sizes, and SHA-256 hashes are listed in [models/MANIFEST.json](models/MANIFEST.json). Weights are not bundled in this repository; extraction requires separately supplied checkpoints. The [training guide](training/README.md) provides the selected recipes and required input formats.
+Checkpoint filenames and sizes are listed in [models/MANIFEST.json](models/MANIFEST.json). Weights are not bundled in this repository; extraction requires separately supplied checkpoints. The [training guide](training/README.md) provides the selected recipes and required input formats.
 
 ```bash
 python scripts/run_chart.py \
